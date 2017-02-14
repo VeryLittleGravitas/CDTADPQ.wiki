@@ -1,3 +1,7 @@
+# Research journal
+
+To ensure that we're meeting our users needs, we made sure to engage with them in a variety of ways to best understand what they understood about the information we were requested to show and notify them about.
+
 ## Initial research survey
 
 We had some immediate questions regarding how to prioritise the work we were going to do in a short space of time, as well as better understand the user needs of the people who would use our service.
