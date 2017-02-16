@@ -21,6 +21,9 @@ Erica Kwan / @pui. Public [LinkedIn profile](https://www.linkedin.com/in/ericakw
 ### 8. DevOps Engineer
 ### 9. Security Engineer
 ### 10. Delivery Manager
+
+Nora Ryan / @nora-vlg. Public [LinkedIn profile](https://www.linkedin.com/in/nora-ryan-34619655)
+
 ### 11. Agile Coach
 ### 12. Business Analyst
 ### 13. Digital Performance Analyst
