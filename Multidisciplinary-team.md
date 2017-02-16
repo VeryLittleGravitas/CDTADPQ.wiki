@@ -4,6 +4,7 @@
 Dan Hon / @danhon. Public [LinkedIn profile](https://www.linkedin.com/in/danhon). 
 
 ### 2. Technical Architect
+Michal Migurski / @migurski. Public [LinkedIn profile](https://www.linkedin.com/in/michalmigurski)
 
 ### 3. Interaction Designer/User Researcher/Usability Tester
 Frances Berriman / @phae. Public [LinkedIn profile](https://www.linkedin.com/in/fberriman)
@@ -14,6 +15,9 @@ Frances Berriman / @phae. Public [LinkedIn profile](https://www.linkedin.com/in/
 
 ### 6. Front End Web Developer
 ### 7. Backend Web Developer
+
+Erica Kwan / @pui. Public [LinkedIn profile](https://www.linkedin.com/in/ericakwan)
+
 ### 8. DevOps Engineer
 ### 9. Security Engineer
 ### 10. Delivery Manager
@@ -21,4 +25,4 @@ Frances Berriman / @phae. Public [LinkedIn profile](https://www.linkedin.com/in/
 ### 12. Business Analyst
 ### 13. Digital Performance Analyst
 
-Based on [GSA 18F Agile Labor Categories](https://pages.18f.gov/agile-labor-categories/)
+The above roles are based on [GSA 18F Agile Labor Categories](https://pages.18f.gov/agile-labor-categories/)
