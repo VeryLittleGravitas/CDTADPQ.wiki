@@ -4,6 +4,10 @@ Welcome to the CDTADPQ wiki!
 
 * See [Multidisciplinary team](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Multidisciplinary-team) for roles.
 
+## Collaboration
+
+* See our [Collaboration tools](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Collaboration-Tools) for how our team is working together.
+
 ## Design exploration
 
 * Sketches and discussion about our [design exploration](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Design-exploration)
