@@ -8,6 +8,10 @@ Welcome to the CDTADPQ wiki!
 
 * Sketches and discussion about our [design exploration](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Design-exploration)
 
+## Technical exploration
+
+* Notes about our [technical exploration](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Technical-exploration)
+
 ## Documentation resources
 
 * [U.S. Digital Service Playbook](https://playbook.cio.gov)
