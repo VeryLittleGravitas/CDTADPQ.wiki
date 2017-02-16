@@ -1,5 +1,47 @@
-## Sprint 1 / Week 1
+# Sprint 1 / Week 1
 
-Rough workflow exploration sketch by @frances.
+## Rough workflow exploration sketch by @frances.
 
 ![Rough workflow sketch](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week1/rough_workflow.jpg)
+
+### CA Resident flow
+
+Signup - what are the minimum field required for signup? Email or phone? Single field? Enter your email address or phone number? 
+
+Do we need the signup flow to include confirmation?
+Yes - otherwise people will sign random other people up. 
+Signup flow needs to include a confirmation step:
+
+1. User receives confirm email or text
+2. User does one click reply or text to confirm
+
+We also probably need to account for sending a standard "messaging and data rates apply" message? 
+
+Complete profile notes:
+
+1. Address (Physical address? How much detail do we need? Just a zipcode?)
+2. Email address / required (or cell)
+3. Cell phone / required (or email)
+4. Notification rate options (once a day?)
+5. Notification types (is this push/text/email etc?) 
+
+### CA Alerts admin
+
+1. Authenticate
+
+View now / later data: *select*.
+I think this means (based on our Slack discussion) an admin user taking a look at *current* and *predicted* data (which we'll have a better idea of when we're able to explore the data that we're using) and then to select a data source upon which to base an alert. 
+
+Write alert copy / create alert
+Thoughts on alert requirements:
+ - alert needs to fit within 1 SMS? Or more? Dialog should help user be aware of copy requirements. 
+ - do we have any alert boilerplate requirements (e.g. STOP to stop receiving etc) 
+ - do we allow one-click send, or, before sending, confirm:
+
+a) this is the copy of what you're sending (preview)
+b) it's an alert of type {fire, whatever alert types we have}
+c) it will be sent to y many number people 
+
+ 
+
+
