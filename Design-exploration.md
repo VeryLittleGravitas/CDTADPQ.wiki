@@ -32,6 +32,14 @@ Complete profile notes:
 View now / later data: *select*.
 I think this means (based on our Slack discussion) an admin user taking a look at *current* and *predicted* data (which we'll have a better idea of when we're able to explore the data that we're using) and then to select a data source upon which to base an alert. 
 
+Thinking aloud about user needs of admin:
+
+ - their job is to make sure that people in (imminent?) danger are warned in the interests of safety and public health
+ - so this isn't (just?) a messaging app
+ - given the data involved, the user needs to judge risk etc to decide who to send messages to
+ - frequent messages will be ignored by end-users if they're not relevant or helpful 
+ - when we display the data source data, we should map it against population centers to help the admin user judge risk/danger of a particular emergency. Heatmap of population? 
+
 Write alert copy / create alert
 Thoughts on alert requirements:
  - alert needs to fit within 1 SMS? Or more? Dialog should help user be aware of copy requirements. 
