@@ -1,7 +1,7 @@
 ## Team roles:
 
 1. Product manager
-2. Technical Arxhitect
+2. Technical Architect
 3. Interaction Designer/User Researcher/Usability Tester
 4. Writer/Content Designer/Content Strategist
 5. Visual Designer
