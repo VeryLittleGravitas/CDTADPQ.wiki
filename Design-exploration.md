@@ -1,10 +1,10 @@
 # Sprint 1 / Week 1
 
-## Rough workflow exploration sketch by @frances.
+## Rough workflow exploration sketch by @phae.
 
 ![Rough workflow sketch](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week1/rough_workflow.jpg)
 
-### CA Resident flow
+### CA Resident flow - notes from @danhon
 
 Signup - what are the minimum field required for signup? Email or phone? Single field? Enter your email address or phone number? 
 
@@ -25,7 +25,7 @@ Complete profile notes:
 4. Notification rate options (once a day?)
 5. Notification types (is this push/text/email etc?) 
 
-### CA Alerts admin
+### CA Alerts admin - notes from @danhon 
 
 1. Authenticate
 
@@ -50,6 +50,8 @@ a) this is the copy of what you're sending (preview)
 b) it's an alert of type {fire, whatever alert types we have}
 c) it will be sent to y many number people 
 
- 
+***
+
+Actions: @phae is going to do rough UI sketches based on the above feedback.
 
 
