@@ -54,4 +54,6 @@ c) it will be sent to y many number people
 
 Actions: @phae is going to do rough UI sketches based on the above feedback.
 
+![Rough landing sketch](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week1/landing_sketch.jpg)
 
+- Making sure that the landing page is something actually useful, so it's easier for visitors to know what the site does.
