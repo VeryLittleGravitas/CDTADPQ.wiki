@@ -22,7 +22,7 @@ Erica Kwan / @pui. Public [LinkedIn profile](https://www.linkedin.com/in/ericakw
 ### 9. Security Engineer
 ### 10. Delivery Manager
 
-Nora Ryan / @nora-vlg. Public [LinkedIn profile](https://www.linkedin.com/in/nora-ryan-34619655)
+Kay Chung / @kerrching Public [LinkedIn profile](https://www.linkedin.com/in/kerrching/)
 
 ### 11. Agile Coach
 ### 12. Business Analyst
