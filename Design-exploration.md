@@ -70,8 +70,8 @@ Actions: @phae is going to do rough UI sketches based on the above feedback.
 
 ![CA.gov mobile header with storm warning](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week1/ca-dot-gov-mobile-header.png)
 
-- CA.gov mobile header with storm warning. Use for reference branding and colors for trust. Safari Responsive Design mode set to iPhone SE 320 x 568. 
+- CA.gov mobile header with storm warning. Use for reference branding and colors for trust. Safari Responsive Design mode set to iPhone SE 320 x 568. Storm warning header banner is white text on #F0722B background.
 
 ![CA.gov mobile view of storm warning section on homepage](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week1/ca-dot-gov-storm-warning.png)
 
-- CA.gov mobile view of homepage storm warning. Use for reference branding and colors for trust. Safari Responsive Design mode set to iPhone SE 320 x 568. 
+- CA.gov mobile view of homepage storm warning. Use for reference branding and colors for trust. Text is white on #CD4130 background. Safari Responsive Design mode set to iPhone SE 320 x 568. 
