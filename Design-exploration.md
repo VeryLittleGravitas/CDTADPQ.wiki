@@ -54,6 +54,10 @@ c) it will be sent to y many number people
 
 Actions: @phae is going to do rough UI sketches based on the above feedback.
 
+*** 
+
+### Rough landing sketch
+
 ![Rough landing sketch](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week1/landing_sketch.jpg)
 
 - Making sure that the landing page is something actually useful, so it's easier for visitors to know what the site does.
@@ -61,3 +65,13 @@ Actions: @phae is going to do rough UI sketches based on the above feedback.
 ![Rough landing sketch](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week1/signup_sketch.jpg)
 
 - Workflow sketch for sign up.  Shows that signup is a multi-step process, as requested by @danhon, with a confirmation required to prevent abuse. Also save setting up the options for what to receive alerts on until the profile is authenticated. This last step then doubles as a profile page and a place to edit address / sms / email options.
+
+### Notes and resources on branding / design for trust
+
+![CA.gov mobile header with storm warning](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week1/ca-dot-gov-mobile-header.png)
+
+- CA.gov mobile header with storm warning. Use for reference branding and colors for trust. Safari Responsive Design mode set to iPhone SE 320 x 568. 
+
+![CA.gov mobile view of storm warning section on homepage](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week1/ca-dot-gov-storm-warning.png)
+
+- CA.gov mobile view of homepage storm warning. Use for reference branding and colors for trust. Safari Responsive Design mode set to iPhone SE 320 x 568. 
