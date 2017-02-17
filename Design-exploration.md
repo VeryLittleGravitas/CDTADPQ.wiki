@@ -58,6 +58,6 @@ Actions: @phae is going to do rough UI sketches based on the above feedback.
 
 - Making sure that the landing page is something actually useful, so it's easier for visitors to know what the site does.
 
-![Rough landing sketch](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week1/landing_sketch.jpg)
+![Rough landing sketch](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week1/signup_sketch.jpg)
 
 - Workflow sketch for sign up.  Shows that signup is a multi-step process, as requested by @danhon, with a confirmation required to prevent abuse. Also save setting up the options for what to receive alerts on until the profile is authenticated. This last step then doubles as a profile page and a place to edit address / sms / email options.
