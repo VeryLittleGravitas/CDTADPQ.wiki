@@ -77,3 +77,10 @@ Actions: @phae is going to do rough UI sketches based on the above feedback.
 
 - CA.gov mobile view of homepage storm warning. Use for reference branding and colors for trust. Safari Responsive Design mode set to iPhone SE 320 x 568. 
 - Text is white on #CD4130 background.
+
+# Sprint 2 / Week 2
+
+@phae: This week, we're looking at implementing some of the designs decided on and discussed in week one, with the hopes of user testing them at the end of the week.  
+
+Here's a simple sketch to show how I see the basic paths through the application working:
+![Sketch of user paths](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/basic-paths.png)
