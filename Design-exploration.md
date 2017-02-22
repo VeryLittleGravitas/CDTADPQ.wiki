@@ -83,4 +83,9 @@ Actions: @phae is going to do rough UI sketches based on the above feedback.
 @phae: This week, we're looking at implementing some of the designs decided on and discussed in week one, with the hopes of user testing them at the end of the week.  
 
 Here's a simple sketch to show how I see the basic paths through the application working:
-![Sketch of user paths](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/basic-paths.jpg)
+![Sketch of user paths](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week2/basic-paths.jpg)
+
+And here is how the layouts look with the GSA Pattern Library applied.  I've spotted a couple of problems with the pattern library (particularly in the header layout).
+![Screenshot of homepage using pattern library](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week2/screenshots/homepage.png)
+
+![Screenshot of registration page using pattern library](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week2/screenshots/registration.png)
