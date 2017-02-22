@@ -83,4 +83,4 @@ Actions: @phae is going to do rough UI sketches based on the above feedback.
 @phae: This week, we're looking at implementing some of the designs decided on and discussed in week one, with the hopes of user testing them at the end of the week.  
 
 Here's a simple sketch to show how I see the basic paths through the application working:
-![Sketch of user paths](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/basic-paths.png)
+![Sketch of user paths](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/basic-paths.jpg)
