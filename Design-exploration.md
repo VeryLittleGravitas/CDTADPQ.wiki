@@ -88,4 +88,4 @@ Here's a simple sketch to show how I see the basic paths through the application
 And here is how the layouts look with the GSA Pattern Library applied.  I've spotted a couple of problems with the pattern library (particularly in the header layout).
 ![Screenshot of homepage using pattern library](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week2/screenshots/homepage.png)
 
-![Screenshot of registration page using pattern library](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week2/screenshots/registration.png)
+![Screenshot of registration page using pattern library](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week2/screenshots/register.png)
