@@ -16,10 +16,14 @@ Welcome to the CDTADPQ wiki!
 
 * Notes about our [technical exploration](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Technical-exploration)
 
-## Documentation resources
+## Installing and running the prototype
 
-* [U.S. Digital Service Playbook](https://playbook.cio.gov)
+* See our documentation to [install and run the prototype](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Installing-and-running-the-prototype).
 
 ## User research
 
 * See the [Research Journal](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Research-journal)
+
+## Reference documentation
+
+* [U.S. Digital Service Playbook](https://playbook.cio.gov)
