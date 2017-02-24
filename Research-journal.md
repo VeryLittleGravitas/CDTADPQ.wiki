@@ -26,4 +26,8 @@ Almost all respondents responded that yes, they would want to be notified about 
 
 This week, we looked at how the users should actually be able to get around the site and understand what their needs would be.  Based on the prior weeks work, we knew that we wanted to prioritise the SMS route, since most people did not want email notifications and the SMS option would be available to more people, since it doesn't rely on having a modern smart phone (for push notifications) or mobile email software, app or access.  Any cell phone can receive an SMS, making it the best option for reaching the most people in an emergency.
 
-As soon as the UI can be clicked through from start to end, we will be testing it with real users, asking them to try out the site and then asking them some questions about how they found the experience.
+## Interview diary
+
+As soon as the UI can be clicked through from start to end, we will be testing it with real users in-person, asking them to try out the site and then asking them some questions about how they found the experience.
+
+
