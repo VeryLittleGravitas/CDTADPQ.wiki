@@ -1,1 +1,49 @@
-Instructions here.
+Before you start, you’ll need Python 3 and Postgres on your local system.
+First, [install Python 3 and Virtualenv](https://github.com/codeforamerica/howto/blob/master/Python-Virtualenv.md).
+Then, [install Postgres](https://github.com/codeforamerica/howto/blob/master/PostgreSQL.md).
+
+1.  Git clone `VeryLittleGravitas/CDTADPQ` to a local directory.
+    
+        git clone https://github.com/VeryLittleGravitas/CDTADPQ
+        cd CDTADPQ
+
+2.  Prepare a [Python virtual environment](http://docs.python-guide.org/en/latest/dev/virtualenvs/). 
+    
+        virtualenv --python `which python3` venv-CDTADPQ
+        source venv-CDTADPQ/bin/activate
+
+3.  Python dependencies are listed in [the requirements file](https://pip.readthedocs.io/en/1.1/requirements.html).
+    Install them with Pip.
+    
+        pip install -r requirements.txt
+
+4.  Create a new Postgres database. Details for this step will vary depending
+    on your system. With [Postgres.app for Mac OS X](http://postgresapp.com/),
+    the steps below should just work.
+    
+        psql -c 'create database cdttemp';
+        DATABASE_URL=postgres://localhost/cdttemp python -m CDTADPQ.data.recreate
+
+5.  To send SMS, [create a Twilio account](https://www.twilio.com).
+    Set up [a phone number capable of sending text messages](https://www.twilio.com/console/phone-numbers/incoming)
+    and [create an API key](https://www.twilio.com/console/dev-tools/api-keys).
+
+6.  Prepare [an environment file for Honcho](https://honcho.readthedocs.io/en/latest/using_procfiles.html#environment-files)
+    with configuration details above.
+
+        tee env-vars <<FILE
+        DATABASE_URL=postgres://localhost/cdttemp
+        FLASK_SECRET_KEY={Make something up}
+        TWILIO_NUMBER={Twilio Phone Number}
+        TWILIO_ACCOUNT={Twilio Account String}
+        TWILIO_SID={Twilio SID String}
+        TWILIO_SECRET={Twilio Secret}
+        FILE
+
+7.  Run the application unit tests to ensure everything is installed correctly.
+    
+        honcho -e env-vars run ./test.py
+
+8.  Run the application.
+    
+        honcho -e env-vars start
