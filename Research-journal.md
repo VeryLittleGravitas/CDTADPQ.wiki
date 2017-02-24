@@ -30,4 +30,10 @@ This week, we looked at how the users should actually be able to get around the 
 
 As soon as the UI can be clicked through from start to end, we will be testing it with real users in-person, asking them to try out the site and then asking them some questions about how they found the experience.
 
+Questions / things we'd like to understand better:
+
+ * Does the signup flow make sense and are users able to easily follow it?
+ * Are we using clear language that explains what the site is for and how to use it?
+ * Is the information about emergencies or non-emergencies clear and understandable?
+ * Are users able to change their settings easily - is it obvious to them how to change or update their alert preferences, phone number or location settings
 
