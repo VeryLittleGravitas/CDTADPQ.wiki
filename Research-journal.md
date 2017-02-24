@@ -37,6 +37,7 @@ Almost all respondents responded that yes, they would want to be notified about 
 ## Conclusions from the questionnaire
  * We should prioritise SMS in the build as the first option we make available to end users.
  * Users are less interested in "non-emergency" alerts, however, users will vary in what they consider to be "emergencies", so we should allow them to choose for themselves what type of information they'd like to know about.
+ * *Forest Fires* were identified as a top emergency type that people were concerned about and considered an emergency, so this would be a good first data set to work with.
 
 # Research journal - week 2
 
