@@ -20,6 +20,8 @@ Almost all respondents responded that yes, they would want to be notified about 
 
 ![](https://fberriman.com/wp-content/uploads/2017/02/emergency-types.png)
 
+[Download full result summary PDF](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week1/survey-results.pdf)
+
 # Research journal - week 2
 
 This week, we looked at how the users should actually be able to get around the site and understand what their needs would be.  Based on the prior weeks work, we knew that we wanted to prioritise the SMS route, since most people did not want email notifications and the SMS option would be available to more people, since it doesn't rely on having a modern smart phone (for push notifications).  Any cell phone can receive an SMS.
