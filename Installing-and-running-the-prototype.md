@@ -22,8 +22,8 @@ Now follow these steps in your bash terminal:
     on your system. With [Postgres.app for Mac OS X](http://postgresapp.com/),
     the steps below should just work.
     
-        psql -c 'create database cdttemp';
-        DATABASE_URL=postgres://localhost/cdttemp python -m CDTADPQ.data.recreate
+        psql -c 'create database test_adpq'
+        DATABASE_URL=postgres://localhost/test_adpq python -m CDTADPQ.data.recreate
 
 5.  To send SMS, [create a Twilio account](https://www.twilio.com).
     Set up [a phone number capable of sending text messages](https://www.twilio.com/console/phone-numbers/incoming)
@@ -32,7 +32,7 @@ Now follow these steps in your bash terminal:
 6.  Prepare [an environment file for Honcho](https://honcho.readthedocs.io/en/latest/using_procfiles.html#environment-files)
     with configuration details above. Create a file called `env-vars` with this content:
 
-        DATABASE_URL=postgres://localhost/cdttemp
+        DATABASE_URL=postgres://localhost/test_adpq
         FLASK_SECRET_KEY={Make something up}
         TWILIO_NUMBER={Twilio Phone Number}
         TWILIO_ACCOUNT={Twilio Account String}
