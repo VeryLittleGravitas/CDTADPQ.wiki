@@ -2,6 +2,18 @@
 
 To ensure that we're meeting our users needs, we made sure to engage with them in a variety of ways to best understand what they understood about the information we were requested to show and notify them about.
 
+The problem statement:
+
+`The working prototype will be an application that will allow California residents to establish and manage their profile and receive emergency and non-emergency notifications via email, Short Message Service (SMS), and/or push notification based on the location and contact information provided in their profile and/or the geo-location of their cellphone if they have opted in for this service. In addition, the working prototype will provide the authorized administrative users with the ability to publish notifications and track, and analyze and visualize related data. The working prototype does not need to implement any authentication or authorization against an external directory or authentication mechanism.`
+
+We, as a team, understand this statement to mean:
+ * The prototype should allow users to receive alerts about emergencies and non-emergencies via SMS, Email or Phone Notification
+ * Users should be able to specify where they want notifications for
+ * We should help them with location settings, possibly by using geo-location services.
+ * There are specialist, admin, users of the system that will manually be configuring and sending alerts, based on information from the mapping.
+ * Admins will want to see the alerts in context, likely on a map.
+ * Admins will also want to know a little more about the alerts they send, perhaps such as how many alerts have been sent, in which areas, how many alerts are "opened" etc.
+
 ## Initial research survey
 
 We had some immediate questions regarding how to prioritise the work we were going to do in a short space of time, as well as better understand the user needs of the people who would use our service.
