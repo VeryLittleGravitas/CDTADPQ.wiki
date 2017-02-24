@@ -1,4 +1,4 @@
-# Research journal
+# Research journal - week 1
 
 To ensure that we're meeting our users needs, we made sure to engage with them in a variety of ways to best understand what they understood about the information we were requested to show and notify them about.
 
@@ -19,3 +19,7 @@ A lot of people find out about emergencies online from Social Networks, but we w
 Almost all respondents responded that yes, they would want to be notified about emergencies in their area, and SMS was the preferred way to be notified about them (suggesting this is where we should prioritise delivery).
 
 ![](https://fberriman.com/wp-content/uploads/2017/02/emergency-types.png)
+
+# Research journal - week 2
+
+This week, we looked at how the users should actually be able to get around the site and understand what their needs would be.  Based on the prior weeks work, we knew that we wanted to prioritise the SMS route, since most people did not want email notifications and the SMS option would be available to more people, since it doesn't rely on having a modern smart phone (for push notifications).  Any cell phone can receive an SMS.
