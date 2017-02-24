@@ -30,16 +30,14 @@ Now follow these steps in your bash terminal:
     and [create an API key](https://www.twilio.com/console/dev-tools/api-keys).
 
 6.  Prepare [an environment file for Honcho](https://honcho.readthedocs.io/en/latest/using_procfiles.html#environment-files)
-    with configuration details above.
+    with configuration details above. Create a file called `env-vars` with this content:
 
-        tee env-vars <<FILE
         DATABASE_URL=postgres://localhost/cdttemp
         FLASK_SECRET_KEY={Make something up}
         TWILIO_NUMBER={Twilio Phone Number}
         TWILIO_ACCOUNT={Twilio Account String}
         TWILIO_SID={Twilio SID String}
         TWILIO_SECRET={Twilio Secret}
-        FILE
 
 7.  Run the application unit tests to ensure everything is installed correctly.
     
