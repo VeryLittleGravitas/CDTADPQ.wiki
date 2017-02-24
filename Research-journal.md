@@ -8,7 +8,7 @@ The problem statement:
 
 We, as a team, understand this statement to mean:
  * The prototype should allow users to receive alerts about emergencies and non-emergencies via SMS, Email or Phone Notification
- * Users should be able to specify where they want notifications for
+ * Users should be able to specify where they want notifications for, and how they receive them
  * We should help them with location settings, possibly by using geo-location services.
  * There are specialist, admin, users of the system that will manually be configuring and sending alerts, based on information from the mapping.
  * Admins will want to see the alerts in context, likely on a map.
