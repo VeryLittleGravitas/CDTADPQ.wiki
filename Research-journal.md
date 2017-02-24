@@ -22,6 +22,10 @@ Almost all respondents responded that yes, they would want to be notified about 
 
 [Download full result summary PDF](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week1/survey-results.pdf)
 
+## Conclusions from the questionnaire
+ * We should prioritise SMS in the build as the first option we make available to end users.
+ * Users are less interested in "non-emergency" alerts, however, users will vary in what they consider to be "emergencies", so we should allow them to choose for themselves what type of information they'd like to know about.
+
 # Research journal - week 2
 
 This week, we looked at how the users should actually be able to get around the site and understand what their needs would be.  Based on the prior weeks work, we knew that we wanted to prioritise the SMS route, since most people did not want email notifications and the SMS option would be available to more people, since it doesn't rely on having a modern smart phone (for push notifications) or mobile email software, app or access.  Any cell phone can receive an SMS, making it the best option for reaching the most people in an emergency.
