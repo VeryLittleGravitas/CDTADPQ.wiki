@@ -14,6 +14,16 @@ We, as a team, understand this statement to mean:
  * Admins will want to see the alerts in context, likely on a map.
  * Admins will also want to know a little more about the alerts they send, perhaps such as how many alerts have been sent, in which areas, how many alerts are "opened" etc.
 
+We also know from this that there are two main types of user:
+
+ * California resident(s)
+ * State-employed administrator(s)
+
+There may also be:
+
+ * Visitors to California
+ * Residents residing elsewhere seeking information on emergencies in California (for the purposes of planning travel, interest or checking on friends and family etc. during an emergency)
+
 ## Initial research survey
 
 We had some immediate questions regarding how to prioritise the work we were going to do in a short space of time, as well as better understand the user needs of the people who would use our service.
