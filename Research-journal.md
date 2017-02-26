@@ -65,7 +65,7 @@ Questions / things we'd like to understand better:
  * Are users able to change their settings easily - is it obvious to them how to change or update their alert preferences, phone number or location settings
 
 Interview notes:
-I asked: "How do you usually find out about emergencies in California?"
+Discussing emergencies and how people find out about them, and how they'd prefer to know about them.
 
 Male, 36, California-home owner:
 `Google, I would usually do that because there was something I wanted to become aware of and I wanted to know more about it.`
@@ -73,3 +73,6 @@ Male, 36, California-home owner:
 `I’d be looking for news stories on google and looking to see if there was a government website.`
 `I’d like to be able to go to google news and find out about an emergency (like a flood or something), and then be able to find an option to go to a service to sign up for alerts [in future].`
 `Maybe it should be like amber alerts, where you’re opted in to begin with then you have to opt out.`
+
+Female, 60, out-of-State resident,
+`Usually someone posts on Facebook, I get most of my news there. I'll usually go and ask someone who lives in that area then if they're okay [if it's something bad], or check their facebook profile. I would like to know when something happens in areas that my family live in.`
