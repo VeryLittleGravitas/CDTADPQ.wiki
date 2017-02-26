@@ -86,4 +86,4 @@ Male, 26, California resident:
 
 # User testing, remote, week 3
 
-[![Video of user testing session](https://fberriman.com/wp-content/uploads/2017/02/yt-ss-1.png)](https://www.youtube.com/watch?v=mPp-rPrUcWE)
+[![Video of user testing session](https://fberriman.com/wp-content/uploads/2017/02/yt-ss-2.png)](https://www.youtube.com/watch?v=mPp-rPrUcWE)
