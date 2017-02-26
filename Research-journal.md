@@ -71,5 +71,5 @@ Male, 36, California-home owner:
 `Google, I would usually do that because there was something I wanted to become aware of and I wanted to know more about it.`
 `There’s two forms of emergency alerts, stuff pushed to you or stuff you hear about because it’s environmental and you expect something might go wrong, so you want authoritative information.`
 `I’d be looking for news stories on google and looking to see if there was a government website.`
-`I’d like to be able to go to google news and find out about an emergency, and then be able to find an option to go to a service to sign up for alerts.`
+`I’d like to be able to go to google news and find out about an emergency (like a flood or something), and then be able to find an option to go to a service to sign up for alerts [in future].`
 `Maybe it should be like amber alerts, where you’re opted in to begin with then you have to opt out.`
