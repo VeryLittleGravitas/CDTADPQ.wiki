@@ -68,7 +68,7 @@ Interview notes:
 Discussing emergencies and how people find out about them, and how they'd prefer to know about them.
 
 Male, 36, California-home owner:
-`Google, I would usually do that because there was something I wanted to become aware of and I wanted to know more about it.`
+`Google, I would usually do that because there was something I had become aware of [via social media] and I wanted to know more about it.`
 `There’s two forms of emergency alerts, stuff pushed to you or stuff you hear about because it’s environmental and you expect something might go wrong, so you want authoritative information.`
 `I’d be looking for news stories on google and looking to see if there was a government website.`
 `I’d like to be able to go to google news and find out about an emergency (like a flood or something), and then be able to find an option to go to a service to sign up for alerts [in future].`
