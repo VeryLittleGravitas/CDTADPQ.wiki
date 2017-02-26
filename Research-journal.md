@@ -76,5 +76,10 @@ Male, 36, California-home owner:
 
 Interviewers note: Amber Alerts are a nationwide system to alert people of child abductions. It utilises the "Wireless Emergency Alert" centralised system to notify the public via cellphone, electronic traffic boards, radio and television. https://www.amberalert.gov/
 
-Female, 60, out-of-State resident,
+Female, 60, out-of-State resident:
 `Usually someone posts on Facebook, I get most of my news there. I'll usually go and ask someone who lives in that area then if they're okay [if it's something bad], or check their facebook profile. I would like to know when something happens in areas that my family live in.`
+
+Discussing alert frequency:
+
+Male, 26, California resident:
+`If I had to sign up to get alerts and they were sending too many, I'd probably try and block it off or ignore it. I'd rather be able to go to a place and look at what's going on than be told about them all the time. Unless it was able to be really specific about where I care about. If I got alerts, I'd want them to be about things I really, really, need to know about - not just "news" or whatever.`
