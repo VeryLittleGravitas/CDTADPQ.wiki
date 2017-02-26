@@ -74,5 +74,7 @@ Male, 36, California-home owner:
 `I’d like to be able to go to google news and find out about an emergency (like a flood or something), and then be able to find an option to go to a service to sign up for alerts [in future].`
 `Maybe it should be like amber alerts, where you’re opted in to begin with then you have to opt out.`
 
+Interviewers note: Amber Alerts are a nationwide system to alert people of child abductions. It utilises the "Wireless Emergency Alert" centralised system to notify the public via cellphone, electronic traffic boards, radio and television. https://www.amberalert.gov/
+
 Female, 60, out-of-State resident,
 `Usually someone posts on Facebook, I get most of my news there. I'll usually go and ask someone who lives in that area then if they're okay [if it's something bad], or check their facebook profile. I would like to know when something happens in areas that my family live in.`
