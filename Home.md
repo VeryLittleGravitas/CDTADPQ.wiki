@@ -1,26 +1,25 @@
 Welcome to the CDTADPQ wiki!
 
-## Multidisciplinary Team
-
-* See [Multidisciplinary team](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Multidisciplinary-team) for roles.
-
 ## Collaboration
 
-* See our [Collaboration tools](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Collaboration-Tools) for how our team is working together.
+* See our [collaboration tools](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Collaboration-Tools) for how our team is working together.
 
-## Design exploration
+## Agile Delivery Process 
+
+* See documentation on our [agile delivery process](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Agile-Delivery-Process)
+
+## User Research
+
+* See the [research journal](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Research-journal)
+
+## Design Exploration
 
 * Sketches and discussion about our [design exploration](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Design-exploration)
 
-## Technical exploration
+## Technical Exploration
 
 * Notes about our [technical exploration](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Technical-exploration)
 
 ## Installing and running the prototype
 
 * See our documentation to [install and run the prototype](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Installing-and-running-the-prototype).
-
-## User research
-
-* See the [Research Journal](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Research-journal)
-
