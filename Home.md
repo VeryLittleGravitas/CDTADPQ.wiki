@@ -8,6 +8,10 @@ Welcome to the CDTADPQ wiki!
 
 * See documentation on our [agile delivery process](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Agile-Delivery-Process)
 
+## 
+
+* In developing the prototype, we have followed the plays defined in the [US Digital Services Playbook](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/US-Digital-Services-Playbook)
+
 ## User Research
 
 * See the [research journal](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Research-journal)
