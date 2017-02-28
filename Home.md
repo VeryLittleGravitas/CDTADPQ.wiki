@@ -1,6 +1,6 @@
 Welcome to the CDTADPQ wiki!
 
-## Multidisciplinary team
+## Multidisciplinary Team
 
 * See [Multidisciplinary team](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Multidisciplinary-team) for roles.
 
@@ -24,6 +24,3 @@ Welcome to the CDTADPQ wiki!
 
 * See the [Research Journal](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Research-journal)
 
-## Reference documentation
-
-* [U.S. Digital Service Playbook](https://playbook.cio.gov)
