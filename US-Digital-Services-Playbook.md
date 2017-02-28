@@ -22,7 +22,10 @@ Our approach to building digital services and products puts the most importance 
 * Key findings were documented in our project wiki, and discussed in our team Slack and in person
 * We are testing with real people [TKTTK every spring]
 
-2. Address the whole experience, from start to finish
+## 2. Address the whole experience, from start to finish
+
+
+
 3. Make it simple and intuitive
 4. Build the service using agile and iterative practices
 5. Structure budgets and contracts to support delivery
