@@ -24,7 +24,14 @@ Our approach to building digital services and products puts the most importance 
 
 ## 2. Address the whole experience, from start to finish
 
+The point of this play is to make sure that the team considers all the different journeys and ways a user might take to meet their goals or have their needs met. By taking an approach of understanding and meeting user needs, we try to make sure that all types of encounter or interaction are thought of so that we can help users achieve their goal. 
 
+### Checklist
+
+* Understand the different points at which people will interact with the service – both online and in person
+* Identify pain points in the current way users interact with the service, and prioritize these according to user needs
+* Design the digital parts of the service so that they are integrated with the offline touch points people use to interact with the service
+* Develop metrics that will measure how well the service is meeting user needs at each step of the service
 
 3. Make it simple and intuitive
 4. Build the service using agile and iterative practices
