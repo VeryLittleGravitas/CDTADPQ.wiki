@@ -87,3 +87,10 @@ Male, 26, California resident:
 # User testing, remote, week 3
 
 [![Video of user testing session](https://fberriman.com/wp-content/uploads/2017/02/yt-ss-2.png)](https://www.youtube.com/watch?v=mPp-rPrUcWE)
+
+As there is now a working prototype available on our staging URL, served by Heroku, it's now easy for us to do some in-person user testing or remote user testing using Validately. 
+
+## Conclusions from user testing - what to change
+Generally, we found that people were able to follow the very simple sign-up flow we'd set up, however, offering multiple options for types of emergencies to sign up for turned out not to work so well. 
+
+Our users don't know why they would have to select different types of emergencies.  So, to address this, we've decided to simplify the options to just show "emergencies" or "non-emergencies" as options for what types of notifications to receive. [Issue 58](https://github.com/VeryLittleGravitas/CDTADPQ/issues/58) addresses this.
