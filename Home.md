@@ -14,7 +14,7 @@
 
 * See our [research journal](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Research-journal)
 * See sketches and discussion about our [design exploration](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Design-exploration)
-* See our [Personas](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Personas)
+* See the [Personas](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Personas) we developed
 
 ## Technical Exploration
 
