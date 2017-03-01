@@ -15,7 +15,7 @@ This is a preparatory sprint to create the basic skeleton and plumbing for the p
 
 ## Sprints 1-n
 Each sprint is of a same length, with the following activities structuring the delivery: 
-planning (team commitment to the scope of the sprint)
+* Sprint planning (team commitment to the scope of the sprint)
 * Daily team standup
 * Development & testing
 * End of sprint review
