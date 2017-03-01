@@ -6,24 +6,24 @@ We're using [personas](https://www.usability.gov/how-to-and-tools/methods/person
 
 ![Steve Rogers headshot](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week3/personas/persona-steve-rogers.png)
 
-Name: Steve Rogers  
+### Steve Rogers  
 Occupation: Stay-at-home dad  
 Education: High-school  
 Location: LA County, California  
 Age: 28
 
-Goals:
+### Steve's goals:
 
 1. Keep his family safe from harm
 2. Keep up to date about any local dangers to his family  
 
-Needs:
+### Steve's needs:
 
 1. Timely and relevant notifications about emergencies where he lives
 2. Timely and relevant notifications about emergencies where his kids go to school
 3. Accurate information
 
-Relevant background:  
+### Steve's background:  
 Steve did not grow up with access to much technology, but picks things up quickly when they are explained to him. He prefers things that are simple and reliable. He does not have a smartphone, and has a regular feature phone.
 
 *** 
@@ -32,26 +32,26 @@ Steve did not grow up with access to much technology, but picks things up quickl
 
 ![Maria Hill headshot](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week3/personas/persona-maria-hill.jpg)  
 
-Name: Maria Hill  
+### Maria Hill  
 Occupation: Senior [Emergency Notification Controller](http://www.calhr.ca.gov/state-hr-professionals/Pages/8116.aspx), [California State Warning Center](http://www.caloes.ca.gov/cal-oes-divisions/warning-center)
 Education: BA Degree  
 Location: Sacramento, California  
 Age: 38
 
-Goals:
+### Maria's goals:
 
 1. Receive, coordinate and verify information about events occurring in California or that could affect California.
 2. Make sure information is disseminated in a timely fashion
 3. Make sure that accurate information is disseminated 
 4. Accurately appraise superiors of unusual conditions or emergency situations
 
-Needs:
+### Maria's needs:
 
 1. Up-to-date information about events that occur in California or could affect California
 2. Tools to ensure maximum notification efforts to alert the California public
 3. Access to clearly understandable information to assess unusual conditions or emergency situations 
 
-Relevant background:
+### Maria's background:
 
 Maria works in a stressful environment and needs to be emotionally stable under stress. Her work requires her to be decisive. In one year, Maria's department makes over 981,000 notifications, so she needs trustworthy information that can help her make decisions quickly when lives may be at stake.
 
