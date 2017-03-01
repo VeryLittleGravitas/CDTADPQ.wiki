@@ -50,4 +50,8 @@ Needs:
 
 1. Up-to-date information about events that occur in California or could affect California
 2. Tools to ensure maximum notification efforts to alert the California public
-3. Access to information to assess unusual conditions or emergency situations 
+3. Access to clearly understandable information to assess unusual conditions or emergency situations 
+
+Relevant background:
+
+Maria works in a stressful environment and needs to be emotionally stable under stress. Her work requires her to be decisive. In one year, Maria's department makes over 981,000 notifications, so she needs trustworthy information that can help her make decisions quickly when lives may be at stake.
