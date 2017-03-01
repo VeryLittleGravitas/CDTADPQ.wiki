@@ -2,3 +2,24 @@ We're using [personas](https://www.usability.gov/how-to-and-tools/methods/person
 
 ***
 
+## User personas
+
+Persona: 
+Photo:
+Fictional name:
+Job title/responsibilities:
+Demographics:
+Goals and tasks:
+Environment:
+
+*** 
+
+## Administrative user personas
+
+Persona: 
+Photo:
+Fictional name:
+Job title/responsibilities:
+Demographics:
+Goals and tasks:
+Environment:
