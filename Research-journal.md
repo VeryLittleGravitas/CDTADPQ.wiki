@@ -94,3 +94,21 @@ As there is now a working prototype available on our staging URL, served by Hero
 Generally, we found that people were able to follow the very simple sign-up flow we'd set up, however, offering multiple options for types of emergencies to sign up for turned out not to work so well. 
 
 Our users don't know why they would have to select different types of emergencies.  So, to address this, we've decided to simplify the options to just show "emergencies" or "non-emergencies" as options for what types of notifications to receive. [Issue 58](https://github.com/VeryLittleGravitas/CDTADPQ/issues/58) addresses this.
+
+# Research journal, week 3
+
+We did some quick user research to find out more about the administrative user who the prototype description says is responsible for publishing (emergency and non-emergency) notifications. Our research identified the [California Governor's Office of Emergency Services](http://www.caloes.ca.gov) which looked like a promising start. 
+
+As we researched more about the Office of Emergency Services, we discovered the [California State Warning Center](http://www.caloes.ca.gov/cal-oes-divisions/warning-center). This division of the Office of Emergency Services is:
+
+> staffed 24 hours a day, seven days a week. The mission of the CSWC is to be the central information hub for statewide emergency communications and notifications. The CSWC is staffed with Emergency Notification Controllers, Emergency Services Coordinators and Senior Communications Coordinators. The CSWC serves as a highly reliable and accurate “one-stop” resource for emergency management, law enforcement and key decision making personnel throughout the state.
+
+We also found information about the volume of notifications that the State Warning Center deals with:
+
+> Last year, staff in the CSWC handled 63,000 calls and more than 50,000 actionable incoming emails. The CSWC also received reports of about 9,000 hazardous material spills, which resulted in more than 226,000 spill notifications to federal, state and local government agencies. In addition, CSWC staff made over 981,000 notifications due to weather related warnings, fires, seismic events and other potential events that could have emergency management impacts.
+
+The description of the State Warning Center included the titles of staff. Our assumption is that "Emergency Notification Controllers" are the possible administrative users of this prototype. By looking for Emergency Notification Controller job descriptions, we were able to find the CalHR specification for [Emergency Notification Controller](http://www.calhr.ca.gov/state-hr-professionals/Pages/8116.aspx). 
+
+This CalHR specification describes the typical tasks that this user would perform as well as information about the minimum qualifications that such users would have. 
+
+We used this research to form the basis of our administrative user [persona](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Personas).
