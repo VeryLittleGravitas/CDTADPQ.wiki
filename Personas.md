@@ -4,22 +4,42 @@ We're using [personas](https://www.usability.gov/how-to-and-tools/methods/person
 
 ## User personas
 
-Persona: 
-Photo:
-Fictional name:
-Job title/responsibilities:
-Demographics:
-Goals and tasks:
-Environment:
+Name: Steve Rogers
+Occupation: Stay-at-home dad
+Education: High-school
+Age: 28
+
+Goals:
+1.
+2.
+3.
+4.
+
+Needs:
+1.
+2.
+3.
+4.
+
+Relevant background:
 
 *** 
 
 ## Administrative user personas
 
-Persona: 
-Photo:
-Fictional name:
-Job title/responsibilities:
-Demographics:
-Goals and tasks:
-Environment:
+Name: Maria Hill
+Occupation: Stay-at-home dad
+Education: BA Degree
+Age: 38
+
+Goals:
+1.
+2.
+3.
+4.
+
+Needs:
+1.
+2.
+3.
+4.
