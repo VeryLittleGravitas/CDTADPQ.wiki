@@ -26,14 +26,37 @@ Our approach to building digital services and products puts the most importance 
 
 The point of this play is to make sure that the team considers all the different journeys and ways a user might take to meet their goals or have their needs met. By taking an approach of understanding and meeting user needs, we try to make sure that all types of encounter or interaction are thought of so that we can help users achieve their goal. 
 
-### Checklist
+We have:
 
 * Understand the different points at which people will interact with the service – both online and in person
 * Identify pain points in the current way users interact with the service, and prioritize these according to user needs
 * Design the digital parts of the service so that they are integrated with the offline touch points people use to interact with the service
 * Develop metrics that will measure how well the service is meeting user needs at each step of the service
 
+Answers to key questions:
+
+* What are the different ways (both online and offline) that people currently accomplish the task the digital service is designed to help with?
+* Where are user pain points in the current way people accomplish the task?
+* Where does this specific project fit into the larger way people currently obtain the service being offered?
+* What metrics will best indicate how well the service is working for its users?
+
 ## 3. Make it simple and intuitive
+
+Our goal is to build digital services and products that are simple and intuitive enough that users succeed first time, unaided.
+
+To do this, we have:
+
+* Used the [US Web Design Standards](https://playbook.cio.gov/designstandards)
+* Used the Design style guide consistently 
+
+Answers to key questions:
+
+* What primary tasks are the user trying to accomplish?
+* Is the language as plain and universal as possible?
+* What languages is your service offered in?
+* If a user needs help while using the service, how do they go about getting it?
+* How does the service’s design visually relate to other government services?
+
 ## 4. Build the service using agile and iterative practices
 ## 5. Structure budgets and contracts to support delivery
 ## 6. Assign one leader and hold that person accountable
