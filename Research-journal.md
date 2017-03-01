@@ -2,6 +2,12 @@
 
 We will update this section throughout the project with our key findings. 
 
+* Most users (55%) prefer to receive emergency notifications by SMS, and then by phone notification (39%) (from survey)
+* Users are less interested in "non-emergency" alerts, but users vary in what they consider to be emergencies (from survey)
+* Forest fires were identified as the top emergency most people were concerned about (from survey)
+* As of November 2016 (latest data), Pew reports that [95% of Americans own a cellphone](http://webcache.googleusercontent.com/search?q=cache%3Ahttp%3A%2F%2Fwww.pewinternet.org%2Ffact-sheet%2Fmobile%2F&oq=cache%3Ahttp%3A%2F%2Fwww.pewinternet.org%2Ffact-sheet%2Fmobile%2F&ie=UTF-8&aqs=chrome..69i57j69i58.2791j0j4&sourceid=chrome-instant&ion=1&bav=on.2,or.&bvm=bv.148441817,d.cGw&biw=1424&bih=954&dpr=2&ech=1&psi=9lO2WLaXC8yX0wKDsK6YDg.1488344054537.3&ei=9lO2WLaXC8yX0wKDsK6YDg&emsg=NCSR&noj=1) (feature phone)
+* As of November 2016 (latest data), Pew reports that [77% of Americans own a smartphone](http://webcache.googleusercontent.com/search?q=cache%3Ahttp%3A%2F%2Fwww.pewinternet.org%2Ffact-sheet%2Fmobile%2F&oq=cache%3Ahttp%3A%2F%2Fwww.pewinternet.org%2Ffact-sheet%2Fmobile%2F&ie=UTF-8&aqs=chrome..69i57j69i58.2791j0j4&sourceid=chrome-instant&ion=1&bav=on.2,or.&bvm=bv.148441817,d.cGw&biw=1424&bih=954&dpr=2&ech=1&psi=9lO2WLaXC8yX0wKDsK6YDg.1488344054537.3&ei=9lO2WLaXC8yX0wKDsK6YDg&emsg=NCSR&noj=1)
+
 # Research journal - week 1
 
 To ensure that we're meeting our users needs, we made sure to engage with them in a variety of ways to best understand what they understood about the information we were requested to show and notify them about.
