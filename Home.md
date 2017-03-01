@@ -12,13 +12,10 @@ Welcome to the CDTADPQ wiki!
 
 * In developing the prototype, we have followed the plays defined in the [US Digital Services Playbook](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/US-Digital-Services-Playbook)
 
-## User Research
+## User research and design exploration
 
-* See the [research journal](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Research-journal)
-
-## Design Exploration
-
-* Sketches and discussion about our [design exploration](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Design-exploration)
+* See our [research journal](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Research-journal)
+* See sketches and discussion about our [design exploration](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Design-exploration)
 
 ## Technical Exploration
 
