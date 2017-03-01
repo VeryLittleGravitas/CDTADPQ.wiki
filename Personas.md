@@ -9,7 +9,7 @@ We're using [personas](https://www.usability.gov/how-to-and-tools/methods/person
 Name: Steve Rogers  
 Occupation: Stay-at-home dad  
 Education: High-school  
-Location: LA County  
+Location: LA County, California
 Age: 28
 
 Goals:
@@ -37,6 +37,7 @@ Steve did not grow up with access to much technology, but picks things up quickl
 Name: Maria Hill  
 Occupation: Senior [Emergency Notification Controller](http://www.calhr.ca.gov/state-hr-professionals/Pages/8116.aspx), [California State Warning Center](http://www.caloes.ca.gov/cal-oes-divisions/warning-center)
 Education: BA Degree  
+Location: Sacramento, California
 Age: 38
 
 Goals:
