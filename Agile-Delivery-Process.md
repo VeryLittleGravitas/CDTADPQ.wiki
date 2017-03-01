@@ -21,5 +21,7 @@ Each sprint is of a same length, with the following activities structuring the d
 * End of sprint review
 * Team retrospective (to continually optimize process)
 
+![sprint cycle](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week3/personas/sprint.png)
+
 ## Project/release retrospective 
 A longer retrospective is held at the end of project delivery to allow for learnings to be betaken on board and fed into future projects or releases. 
