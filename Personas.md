@@ -10,18 +10,18 @@ Education: High-school
 Age: 28
 
 Goals:
-1. 
-2.
-3.
-4.
+1. Protect America
+2. Punch Nazis
+3. Defeat Hydra
+4. Keep children and family safe
 
 Needs:
-1.
-2.
-3.
-4.
+1. Timely and relevant notifications about emergencies where he lives
+2. Timely and relevant notifications about emergencies where his kids go to school
+3. Accurate information
 
 Relevant background:
+Steve did not grow up with access to much technology, but picks things up quickly when they are explained to him. He prefers things that are simple and reliable. He does not have a smartphone, and has a regular feature phone.
 
 *** 
 
