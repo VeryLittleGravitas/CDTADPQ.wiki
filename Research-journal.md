@@ -1,3 +1,7 @@
+# Key findings
+
+We will update this section throughout the project with our key findings. 
+
 # Research journal - week 1
 
 To ensure that we're meeting our users needs, we made sure to engage with them in a variety of ways to best understand what they understood about the information we were requested to show and notify them about.
