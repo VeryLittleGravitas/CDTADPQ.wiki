@@ -5,8 +5,11 @@ We're using [personas](https://www.usability.gov/how-to-and-tools/methods/person
 ## User personas
 
 Name: Steve Rogers
+
 Occupation: Stay-at-home dad
+
 Education: High-school
+
 Age: 28
 
 Goals:
