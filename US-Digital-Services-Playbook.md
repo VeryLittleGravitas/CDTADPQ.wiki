@@ -4,8 +4,9 @@ In developing this prototype, we're following the plays identified in the [US Di
 
 Our approach to building digital services and products puts the most importance on understanding and meeting user needs. During the short development period of this prototype project, we have:
 
-* spent time with current and prospective users of emergency alert systems 
+* spent time with current and prospective public users of emergency alert systems 
 * used qualitative and quantitive research methods to understand goals, needs and behaviors, while valuing the time of participants
+* performed user research to identify the state administrative user of the emergency alert system
 * tested prototypes of our work with real people
 * documented the findings about user goals, needs, behaviors and preferences
 * shared findings informally and formally with our team
@@ -14,11 +15,11 @@ Our approach to building digital services and products puts the most importance 
 
 ### Answers to key questions
 
-* Our primary users are: a) California residents and b) State-employed administrators who have the job of informing residents about emergencies
-* The user needs our service will address are: [TKTKTK]
-* The people who will have the most difficulty using this service are [TKTKTK]
-* The research methods we used were: [TKTKTK]
-* The key findings were: [TKTKTK]
+* Our primary users are: a) California residents and b) State-employed administrators who have the job of informing residents about emergencies. We have documented these primary users in the form of [Personas](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Personas)
+* The user needs our service will address are detailed in our [persona](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Personas) documentation
+* The people who will have the most difficulty using this service are those who are unfamiliar with web services
+* The research methods we used were: a) user surveys, b) personas, c) interviews, and d) interactive user testing
+* The key findings of our research are documented in our [research journal](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Research-journal)
 * Key findings were documented in our project wiki, and discussed in our team Slack and in person
 * We are testing with real people [TKTTK every spring]
 
