@@ -4,10 +4,9 @@ We're using [personas](https://www.usability.gov/how-to-and-tools/methods/person
 
 ## User personas
 
-![Steve Rogers headshot](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week3/personas/persona-
+![Steve Rogers headshot](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week3/personas/persona-steve-rogers.png)
 
 Name: Steve Rogers  
-steve-rogers.png)  
 Occupation: Stay-at-home dad  
 Education: High-school  
 Location: LA County
@@ -33,7 +32,7 @@ Steve did not grow up with access to much technology, but picks things up quickl
 
 ## Administrative user personas
 
-![Maria Hill headshot](CDTADPQ/documentation/week3/personas/persona-maria-hill.jpg)  
+![Maria Hill headshot](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week3/personas/persona-maria-hill.jpg)  
 
 Name: Maria Hill  
 Occupation: Senior [Emergency Notification Controller](http://www.calhr.ca.gov/state-hr-professionals/Pages/8116.aspx), [California State Warning Center](http://www.caloes.ca.gov/cal-oes-divisions/warning-center)
