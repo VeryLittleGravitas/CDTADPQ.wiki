@@ -9,7 +9,7 @@ We're using [personas](https://www.usability.gov/how-to-and-tools/methods/person
 Name: Steve Rogers  
 Occupation: Stay-at-home dad  
 Education: High-school  
-Location: LA County
+Location: LA County  
 Age: 28
 
 Goals:
@@ -36,7 +36,7 @@ Steve did not grow up with access to much technology, but picks things up quickl
 
 Name: Maria Hill  
 Occupation: Senior [Emergency Notification Controller](http://www.calhr.ca.gov/state-hr-professionals/Pages/8116.aspx), [California State Warning Center](http://www.caloes.ca.gov/cal-oes-divisions/warning-center)
-Education: BA Degree
+Education: BA Degree  
 Age: 38
 
 Goals:
@@ -55,3 +55,5 @@ Needs:
 Relevant background:
 
 Maria works in a stressful environment and needs to be emotionally stable under stress. Her work requires her to be decisive. In one year, Maria's department makes over 981,000 notifications, so she needs trustworthy information that can help her make decisions quickly when lives may be at stake.
+
+Maria is a former dispatcher, and her job requires her to be familiar with radio, telephone and teletype systems. She is experienced with PCs and Windows and MS-DOS systems, but her day-to-day work is mainly done through legacy technology systems. 
