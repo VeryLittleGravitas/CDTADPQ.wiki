@@ -14,10 +14,8 @@ Age: 28
 
 Goals:
 
-1. Protect America
-1. Punch Nazis
-1. Defeat Hydra
-1. Keep children and family safe
+1. Keep his family safe from harm
+2. Keep up to date about any local dangers to his family  
 
 Needs:
 
