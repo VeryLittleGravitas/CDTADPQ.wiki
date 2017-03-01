@@ -10,12 +10,14 @@ Education: High-school
 Age: 28
 
 Goals:
+
 1. Protect America
-2. Punch Nazis
-3. Defeat Hydra
-4. Keep children and family safe
+1. Punch Nazis
+1. Defeat Hydra
+1. Keep children and family safe
 
 Needs:
+
 1. Timely and relevant notifications about emergencies where he lives
 2. Timely and relevant notifications about emergencies where his kids go to school
 3. Accurate information
