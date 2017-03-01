@@ -89,3 +89,76 @@ And here is how the layouts look with the GSA Pattern Library applied.  I've spo
 ![Screenshot of homepage using pattern library](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week2/screenshots/homepage.png)
 
 ![Screenshot of registration page using pattern library](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week2/screenshots/register.png)
+
+# Sprint 3 / Week 3
+
+We've done some thinking about notifications and the different types that might be involved. Currently, we support:
+
+## Emergency notifications
+
+### 1. Automatic Fire Emergency Notifications
+
+The flow for Automatic Fire Emergency Notifications is: 
+
+1. Every hour, the application requests the latest fire data 
+2. The lat/long of a fire is mapped to a zipcode (the Fire Zipcode)
+3. We look for users within 50 miles of the zipcode of a fire
+4. We automatically send an emergency notification to all users whose location is within 50 miles of the Fire Zipcode
+
+**Of note, these notifications are:***
+
+* classed as **Emergency** notifications
+* sent **automatically** without human intervention or requiring a human to publish them
+* **geofenced**, i.e. not broadcast, only sent to some users, not all users 
+ 
+### 2. Admin Published Fire Emergency Notifications
+
+The flow for Admin Published Fire Emergency Notifications is:
+
+1. Every hour, the application requests the latest fire data
+2. The lat/long of a fire is mapped to a zipcode (the Fire Zipcode)
+3. The admin logs in to the admin page
+4. A list of current fires is displayed on the admin page. For each fire, a name and a lat/long is displayed, e.g. "PARKER HOLLOW #1 fire near 38.44, -83.14"
+5. A link is displayed with each current fire to "Tell people"
+6. Clicking "Tell people" leads to the message send interface with pre-existing notification copy.
+7. If needed, the admin can edit the notification copy. 
+8. When the admin presses "Send Alerts" the alert will be sent to users within 50 miles of the Fire Zipcode
+
+**Of note, these notifications are:**
+
+* classed as **Emergency** notifications
+* sent **manually** 
+* **geofenced**, i.e. not broadcast, only sent to some users, not all users 
+
+### 3. Admin Published Emergency Notifications
+
+The flow for Admin Published Emergency Notifications is:
+
+1. The admin logs in to the admin page
+2. Relevant data about emergencies in California or that could affect California are displayed as a list or on a map
+3. The admin can write copy for an emergency notification
+4. The admin can select alert type as "emergency"
+4. By pressing "Send alerts" an emergency alert is sent to all users 
+
+**Of note, these notifications are:**
+
+* classed as **Emergency** notifications
+* sent **manually** 
+* **broadcast** - they are sent to all users regardless of location
+
+## Admin Published Non-Emergency Notifications
+
+The flow for Admin Published Emergency Notifications is:
+
+1. The admin logs in to the admin page
+2. Relevant data about emergencies in California or that could affect California are displayed as a list or on a map
+3. The admin can write copy for a notification
+4. The admin can select alert type as "non-emergency" 
+4. By pressing "Send alerts" a non-emergency alert is sent to all users who have opted-in to receive non-emergency alerts
+
+**Of note, these notifications are:**
+
+* classed as **Non-Emergency** notifications
+* sent **manually** 
+* **broadcast** - they are sent to all users who have opted-in to receive Non-Emergency alerts, regardless of location
+
