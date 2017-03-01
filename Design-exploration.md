@@ -105,7 +105,7 @@ The flow for Automatic Fire Emergency Notifications is:
 3. We look for users within 50 miles of the zipcode of a fire
 4. We automatically send an emergency notification to all users whose location is within 50 miles of the Fire Zipcode
 
-**Of note, these notifications are:***
+**Of note, these notifications are:**
 
 * classed as **Emergency** notifications
 * sent **automatically** without human intervention or requiring a human to publish them
