@@ -10,7 +10,7 @@ Education: High-school
 Age: 28
 
 Goals:
-1.
+1. 
 2.
 3.
 4.
