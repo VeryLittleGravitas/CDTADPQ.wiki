@@ -44,8 +44,10 @@ Goals:
 1. Receive, coordinate and verify information about events occurring in California or that could affect California.
 2. Make sure information is disseminated in a timely fashion
 3. Make sure that accurate information is disseminated 
+4. Accurately appraise superiors of unusual conditions or emergency situations
 
 Needs:
 
-1. Automatically receive information about events that occur in California or could affect California
-2. Tools to coordinate the dissemination of information to the public in a timely fashion
+1. Up-to-date information about events that occur in California or could affect California
+2. Tools to ensure maximum notification efforts to alert the California public
+3. Access to information to assess unusual conditions or emergency situations 
