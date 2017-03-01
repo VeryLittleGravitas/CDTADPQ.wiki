@@ -29,13 +29,13 @@ Steve did not grow up with access to much technology, but picks things up quickl
 
 ## Administrative user personas
 
-Name: Maria Hill
-Occupation: Stay-at-home dad
+Name: Maria Hill  
+Occupation: Senior [Emergency Notification Controller](http://www.calhr.ca.gov/state-hr-professionals/Pages/8116.aspx), [California State Warning Center](http://www.caloes.ca.gov/cal-oes-divisions/warning-center)
 Education: BA Degree
 Age: 38
 
 Goals:
-1.
+1. 
 2.
 3.
 4.
