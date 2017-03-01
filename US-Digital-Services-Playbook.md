@@ -19,9 +19,8 @@ Our approach to building digital services and products puts the most importance 
 * The user needs our service will address are detailed in our [persona](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Personas) documentation
 * The people who will have the most difficulty using this service are those who are unfamiliar with web services
 * The research methods we used were: a) user surveys, b) personas, c) interviews, and d) interactive user testing
-* The key findings of our research are documented in our [research journal](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Research-journal)
-* Key findings were documented in our project wiki, and discussed in our team Slack and in person
-* We are testing with real people [TKTTK every spring]
+* The key findings of our research are documented in our [research journal](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Research-journal) and were discussed regularly in our team Slack and in person
+* We are testing with real people [TKTTK every sprint]
 
 ## 2. Address the whole experience, from start to finish
 
@@ -34,14 +33,14 @@ The point of this play is to make sure that the team considers all the different
 * Design the digital parts of the service so that they are integrated with the offline touch points people use to interact with the service
 * Develop metrics that will measure how well the service is meeting user needs at each step of the service
 
-3. Make it simple and intuitive
-4. Build the service using agile and iterative practices
-5. Structure budgets and contracts to support delivery
-6. Assign one leader and hold that person accountable
-7. Bring in experienced teams
-8. Choose a modern technology stack
-9. Deploy in a flexible hosting environment
-10. Automate testing and deployments
-11. Manage security and privacy through reusable processes
-12. Use data to drive decisions
-13. Default to open
+## 3. Make it simple and intuitive
+## 4. Build the service using agile and iterative practices
+## 5. Structure budgets and contracts to support delivery
+## 6. Assign one leader and hold that person accountable
+## 7. Bring in experienced teams
+## 8. Choose a modern technology stack
+## 9. Deploy in a flexible hosting environment
+## 10. Automate testing and deployments
+## 11. Manage security and privacy through reusable processes
+## 12. Use data to drive decisions
+## 13. Default to open
