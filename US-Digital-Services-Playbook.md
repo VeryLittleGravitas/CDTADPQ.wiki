@@ -28,8 +28,8 @@ The point of this play is to make sure that the team considers all the different
 
 We have:
 
-* Thought about the different ways in which people might encounter and use this service. In the case of this prototype, many of these considerations may be out of scope - for example, what communications might people encounter to make them aware of the service and the value or need that the service will provide or meet for users. See also our work in [personas]((https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Personas)) that also details how for example an administrative user might use and encounter the admin interface to this service. The user stories in our Kanban board and issues also reflect the thought we have put in to considering how users might interact with this service.
-* Identify pain points in the current way users interact with the service, and prioritize these according to user needs: there is no SMS state-wide emergency notification system, so the lack of such a service is a pain point. Our research also indicated that people find out about emergencies after the fact in newspapers. Further, in researching the job description of possible admin users, we saw that there is a high likelihood that they have to use legacy Windows and MS-DOS systems. 
+* Thought about the different ways in which people might encounter and use this service. In the case of this prototype, many of these considerations may be out of scope - for example, what communications might people encounter to make them aware of the service and the value or need that the service will provide or meet for users. See also our work on [personas]((https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Personas)) that details how an administrative user might encounter and engage with the admin interface to this service. The user stories and issues in our Kanban board also reflect the thought we have put in to considering how users might interact with this service.
+* Identify pain points in the current way users interact with the service, and prioritize these according to user needs: there is no SMS state-wide emergency notification system, so the lack of such a service is a pain point. Our research also indicated that people find out about emergencies after the fact, in newspapers. Further, in researching the job description of possible admin users, we saw that there is a high likelihood that they have to use legacy Windows and MS-DOS systems. 
 * Design the digital parts of the service so that they are integrated with the offline touch points people use to interact with the service: this is out of scope of the prototype, see above. Our consideration would include communication about the service. 
 * Develop metrics that will measure how well the service is meeting user needs at each step of the service. See our notes about [performance and metrics](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Performance-and-metrics) and user stories about tracking and visualizing data that have been tagged as either MVP or stretch for implementation. 
 
@@ -37,10 +37,6 @@ Answers to key questions:
 
 Our [user research journal](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Research-journal), [personas](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Personas) and [Performance and metrics](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Performance-and-metrics) provides responses to the key questions of this play. 
 
-* What are the different ways (both online and offline) that people currently accomplish the task the digital service is designed to help with?
-* Where are user pain points in the current way people accomplish the task?
-* Where does this specific project fit into the larger way people currently obtain the service being offered?
-* What metrics will best indicate how well the service is working for its users?
 
 ## 3. Make it simple and intuitive
 
@@ -76,9 +72,9 @@ Answers to key questions:
 * production deployments are automatically performed in under 5 mintutes
 * each iteration/sprint is 5 days
 * we are using Github's branches for version control 
-* we are using Github's Issues and Kanban to log and track bugs and tickets and user stories. During this short prototype development period, bugs were logged as Issues and prioritized against delivering the MVP on time and with the team and product manager collectively deciding. 
+* we are using Github's Issues and Kanban board to log and track work (bugs and user stories). During this short prototype development period, bugs were logged as Issues and prioritized by the product owner to ensure the highest value fixes were delivered the earliest.
 * the feature backlog is managed in the [project Kanban](https://github.com/VeryLittleGravitas/CDTADPQ/projects/1) 
-* due to the short timescale of prototype delivery and the short backlog, we have reviewed and re-prioritized the feature and bug backlog at the beginning of each sprint, and allowed for review and re-prioritization during the morning standup meeting as required 
+* we reviewed and re-prioritized the feature and bug backlog at the beginning of each sprint, and due to the short timescale of prototype delivery and the short backlog, we also allowed for review and re-prioritization during the morning standup meeting if required. 
 * user feedback was collected during each sprint. It was collected and documented in the [research journal](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Research-journal) and the findings used to update Issues as required
 * our user [research journal](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Research-journal) documents the gaps that we identified and the steps and considerations we took to address those needs
 
@@ -88,7 +84,7 @@ This play does not apply to the scope and exercise of prototype delivery.
 
 ## 6. Assign one leader and hold that person accountable
 
-The project/product leader is identified in the documentation about [our team](https://github.com/VeryLittleGravitas/CDTADPQ#2-the-team).
+The project/product leader is identified in the README documentation 
 
 ## 7. Bring in experienced teams
 
