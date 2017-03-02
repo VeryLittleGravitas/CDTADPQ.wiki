@@ -156,7 +156,7 @@ The flow for Admin Published Emergency Notifications is:
 4. The admin can select alert type as "non-emergency" 
 4. By pressing "Send alerts" a non-emergency alert is sent to all users who have opted-in to receive non-emergency alerts
 
-(https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week3/admindash.png)
+![Screenshot of admin dashboard work in progress](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week3/admindash.png)
 
 **Of note, these notifications are:**
 
