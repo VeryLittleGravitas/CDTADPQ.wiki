@@ -124,7 +124,15 @@ The prototype provides agency contact details that public users can use to repor
 
 ## 12. Use data to drive decisions
 
+Due to the scope and timeline of this prototype, we only have user research data. The short development time means that there has been no opportunity to collect meaningful and useful data that would inform subsequent design and development. However:
 
-
+* we have implemented automatic and continuous monitoring
+* we have implemented Google Analytics to measure user behavior 
 
 ## 13. Default to open
+
+We believe in open. It makes things better. We have:
+
+* included a link in the footer of page templates so that public users can report bugs and issues
+* licensed our work under the MIT license
+* documented our work in the open
