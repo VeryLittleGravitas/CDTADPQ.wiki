@@ -84,13 +84,47 @@ Answers to key questions:
 
 ## 5. Structure budgets and contracts to support delivery
 
-
+This play does not apply to the scope and exercise of prototype delivery.
 
 ## 6. Assign one leader and hold that person accountable
+
+The project/product leader is identified in the documentation about [our team](https://github.com/VeryLittleGravitas/CDTADPQ#2-the-team).
+
 ## 7. Bring in experienced teams
+
+[Our team](https://github.com/VeryLittleGravitas/CDTADPQ#2-the-team) has industry-recognized award-winning direct experience in the required fields to design and deliver modern digital services that meet user needs. 
+
 ## 8. Choose a modern technology stack
+
+Our README includes a summary of our [modern technology stack](https://github.com/VeryLittleGravitas/CDTADPQ#procurement-requirements) in item (l).
+
 ## 9. Deploy in a flexible hosting environment
+
+Our README includes a description of how the prototype has been deployed in a [flexible hosting environment](https://github.com/VeryLittleGravitas/CDTADPQ#procurement-requirements) in items (m) and (r).
+
 ## 10. Automate testing and deployments
+
+Our README includes a description of how we have [automated testing and deployments](https://github.com/VeryLittleGravitas/CDTADPQ#procurement-requirements) in items (n) and (o).
+
 ## 11. Manage security and privacy through reusable processes
+
+The prototype relies upon the collection and usage of personal information from users. We have made sure not to collect more information than is necessary. For example, we have restricted the prototype to collect only the following information:
+
+* phone number (for SMS notification)
+* zipcode (for location)
+* notification preference (opt-in for non-emergency notifications)
+* optional email address if the user would prefer notification by email
+
+We have decided that there is no need to collect: 
+
+* name
+* address
+
+The prototype provides agency contact details that public users can use to report security issues.
+
 ## 12. Use data to drive decisions
+
+
+
+
 ## 13. Default to open
