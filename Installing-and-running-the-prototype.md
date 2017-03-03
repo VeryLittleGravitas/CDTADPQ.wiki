@@ -1,6 +1,6 @@
 Dependencies:
 
-* A Github account
+* A [Github](https://github.com) account
 * A computer running macOS 10.12.0 or later with Xcode 8 or later
 * Python 3 and Virtualenv (we recommend using [homebrew](https://brew.sh) to install and manage these packages)
 * PostgreSQL 9.5 or later (we recommend using [Postgres.app](http://postgresapp.com/))
