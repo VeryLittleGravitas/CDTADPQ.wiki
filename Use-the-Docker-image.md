@@ -25,27 +25,7 @@ CA-Alerts has been deployed into a Docker container. Follow these instructions t
         REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE  
         ca-alerts           latest              25442027c068        1 minute ago        469 MB
 
-5. Rename the `docker-env-vars` file in the root of the repo to `env-vars` to
-
-* configuring PostgreSQL database
-* accessing the Twilio SMS account
-* accessing the Mailgun email account
-* setting the admin username
-* setting the admin password
-* setting the geofence radius for publishing automatic emergency alerts
-
-        FLASK_SECRET_KEY={Secret string you choose}
-        DATABASE_URL={PostgreSQL database connection string}
-        TWILIO_NUMBER={Twilio phone number}
-        TWILIO_ACCOUNT={Twilio account ID}
-        TWILIO_SID={Twilio API SID}
-        TWILIO_SECRET={Twilio API secret}
-        MAILGUN_API_KEY={Mailgun API key}
-        MAILGUN_DOMAIN={Mailgun account domain}
-        MAILGUN_SENDER={Mailgun sender email address}
-        ADMIN_USERNAME={Admin username you choose}
-        ADMIN_PASSWORD={Admin password you choose}
-        RADIUS_MILES={Radius in miles for alerts}
+5. Rename the `docker-env-vars` file in the root of the repo to `env-vars`, with [configuration settings described here](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Environment-Configuration).
 
 6. Run the docker image
 
