@@ -2,7 +2,7 @@ Dependencies:
 
 * A Github account
 * A computer running macOS 10.12.0 or later with Xcode 8 or later
-* Python 3 and Virtualenv (we recommend using [homebrew](https://brew.sh))
+* Python 3 and Virtualenv (we recommend using [homebrew](https://brew.sh) to install and manage these packages)
 
 
 
