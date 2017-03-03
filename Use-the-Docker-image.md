@@ -1,4 +1,4 @@
-CA-Alerts has been deployed into a Docker container. Follow these instructions to run the application from the container.
+1. CA-Alerts has been deployed into a Docker container. Follow these instructions to run the application from the container.
 
 Dependencies:
 
@@ -27,7 +27,7 @@ The command should return something like this:
 4. Run the Docker image:
 
 
-        $ docker run ca-alerts
+        $ docker run ca-alerts  
 
 
 Attempt to prevent this from happening:
