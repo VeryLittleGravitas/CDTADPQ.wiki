@@ -24,11 +24,15 @@ The command should return a list of images and you should see something like:
         REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE  
         ca-alerts           latest              25442027c068        1 minute ago        469 MB
 
+
 4. Run the Docker image:
+
 
         $ docker run ca-alerts
 
+
 5. Attempt to prevent this from happening:
+
 
 
     00:27:21 system | web.1 started (pid=9)
