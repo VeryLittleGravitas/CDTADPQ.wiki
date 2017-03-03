@@ -1,3 +1,8 @@
+Dependencies:
+
+* A Github account
+* A computer running macOS 10.12.0 or later with Xcode 8 or later
+
 Before you start, you’ll need Python 3 and Postgres on your local system.
 First, [install Python 3 and Virtualenv](https://github.com/codeforamerica/howto/blob/master/Python-Virtualenv.md).
 Then, [install Postgres](https://github.com/codeforamerica/howto/blob/master/PostgreSQL.md).
