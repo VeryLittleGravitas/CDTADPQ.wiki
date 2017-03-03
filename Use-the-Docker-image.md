@@ -29,8 +29,7 @@ The command should return something like this:
         $ docker run ca-alerts  
 
 
-6. Attempt to prevent this from happening:
-
+Attempt to prevent this from happening:
 
     00:27:21 system | web.1 started (pid=9)
     00:27:21 web.1  | [2017-03-03 00:27:21 +0000] [10] [INFO] Starting gunicorn 19.6.0
