@@ -37,15 +37,21 @@ https://alerts-ca.herokuapp.com/register
 ![Responsive - profile close account detail](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week4/screenshots/mobile-005-profile-close-detail.png)
 
 ## Authorized State emergency worker dashboard
+https://alerts-ca.herokuapp.com/admin/
 
 ![Desktop - Authorized State emergency worker dashboard](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week4/screenshots/desktop-005-admindashboard.png)
+
+![Desktop - map detail - display registered users](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week4/screenshots/desktop-010-admin-map-users.png)
+
+![Desktop - map detail - display a flood](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week4/screenshots/desktop-011-admin-map-flood.png)
+
+![Desktop - map detail - display a fire](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week4/screenshots/desktop-012-admin-map-fire.png)
 
 ![Desktop - expanded dashboard](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week4/screenshots/desktop-006-admindashboard-expanded.png)
 
 ![Responsive - Authorized State emergency worker dashboard](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week4/screenshots/mobile-002-admindashboard.png)
 
 ![Responsive - dashboard map detail](https://github.com/VeryLittleGravitas/CDTADPQ/blob/master/documentation/week4/screenshots/mobile-003-admindashboard-map.png)
-
 
 
 ## Compose emergency alert
