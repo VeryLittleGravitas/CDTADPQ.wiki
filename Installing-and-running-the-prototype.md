@@ -31,7 +31,7 @@ Now follow these steps in your bash terminal:
 4.  Create a new Postgres database. With [Postgres.app 9.5 for Mac OS X](http://postgresapp.com/),
     the steps below should work:
     
-    $ "/Applications/Postgres.app/Contents/Versions/9.5/bin/psql" -c 'create database test_adpq'
+    $ "/Applications/Postgres.app/Contents/Versions/9.5/bin/psql" -c 'create database test_adpq'  
     $ DATABASE_URL=postgres://localhost/test_adpq python -m CDTADPQ.data.recreate
 
 5.  To send SMS, [create a Twilio account](https://www.twilio.com).
