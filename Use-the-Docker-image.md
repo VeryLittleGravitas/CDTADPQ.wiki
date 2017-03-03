@@ -24,12 +24,12 @@ The command should return something like this:
         ca-alerts           latest              25442027c068        1 minute ago        469 MB
 
 4. Run the Docker image:
-
+5. Some more numbers
 
         $ docker run ca-alerts  
 
 
-Attempt to prevent this from happening:
+6. Attempt to prevent this from happening:
 
     00:27:21 system | web.1 started (pid=9)
     00:27:21 web.1  | [2017-03-03 00:27:21 +0000] [10] [INFO] Starting gunicorn 19.6.0
