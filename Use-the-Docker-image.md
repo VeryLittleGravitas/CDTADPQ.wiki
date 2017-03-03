@@ -36,6 +36,7 @@ This file supplies the environment variables for:
 * setting the admin password
 * setting the geofence radius for publishing automatic emergency alerts
 
+
         FLASK_SECRET_KEY={Secret string you choose}
         DATABASE_URL={PostgreSQL database connection string}
         TWILIO_NUMBER={Twilio phone number}
