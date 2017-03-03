@@ -15,7 +15,7 @@
 * Our [research journal](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Research-journal) includes our *key findings* and a weekly record of our research.
 * See sketches and discussion about our [design exploration](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Design-exploration)
 * See our [personas](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Personas), developed based on research
-* View screenshots of the application [screenshots of the application](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/CA-Alerts-Walkthrough)
+* View [screenshots of the application](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/CA-Alerts-Walkthrough)
 
 ## Technical Exploration
 
