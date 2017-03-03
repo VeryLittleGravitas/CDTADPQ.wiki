@@ -1,4 +1,4 @@
-1. CA-Alerts has been deployed into a Docker container. Follow these instructions to run the application from the container.
+CA-Alerts has been deployed into a Docker container. Follow these instructions to run the application from the container.
 
 Dependencies:
 
@@ -10,7 +10,7 @@ Dependencies:
         $ git clone https://github.com/VeryLittleGravitas/CDTADPQ
         $ cd CDTADPQ
 
-2. Create the Docker image:
+2. Create a Docker image:
 
         $ docker build -t ca-alerts .
 
@@ -22,7 +22,6 @@ The command should return something like this:
 
         REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE  
         ca-alerts           latest              25442027c068        1 minute ago        469 MB
-
 
 4. Run the Docker image:
 
