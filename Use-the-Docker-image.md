@@ -4,6 +4,8 @@ Dependencies:
 
 * A [Github](https://github.com) account
 * [Docker](https://www.docker.com) for your appropriate platform
+* A funded and appropriately configured [Twilio](https://www.twilio.com) account to support sending SMS messages
+* A funded and appropriately configured [Mailgun](https://www.mailgun.com) account to support sending emails
 
 1.  Git clone `VeryLittleGravitas/CDTADPQ` to a local directory:
     
@@ -23,7 +25,16 @@ Dependencies:
         REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE  
         ca-alerts           latest              25442027c068        1 minute ago        469 MB
 
-5. Create a file of environment variables called `env-vars` for configuring the PostgreSQL database, Twilio SMS account, Mailgun email account, and other details:
+5. Rename the `docker-env-vars` file in the root of the repo to `env-vars` and edit its values.
+
+This file supplies the environment variables for:
+
+* configuring PostgreSQL database
+* accessing the Twilio SMS account
+* accessing the Mailgun email account
+* setting the admin username
+* setting the admin password
+* setting the geofence radius for publishing automatic emergency alerts
 
         FLASK_SECRET_KEY={Secret string you choose}
         DATABASE_URL={PostgreSQL database connection string}
