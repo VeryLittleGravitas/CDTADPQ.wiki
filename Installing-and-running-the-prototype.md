@@ -38,15 +38,7 @@ Now follow these steps in your bash terminal:
     Set up [a phone number capable of sending text messages](https://www.twilio.com/console/phone-numbers/incoming)
     and [create an API key](https://www.twilio.com/console/dev-tools/api-keys).
 
-6.  Prepare [an environment file for Honcho](https://honcho.readthedocs.io/en/latest/using_procfiles.html#environment-files)
-    with configuration details above. Create a file called `env-vars` with this content:
-
-        DATABASE_URL=postgres://localhost/test_adpq
-        FLASK_SECRET_KEY={Make something up}
-        TWILIO_NUMBER={Twilio Phone Number}
-        TWILIO_ACCOUNT={Twilio Account String}
-        TWILIO_SID={Twilio SID String}
-        TWILIO_SECRET={Twilio Secret}
+6.  Create a file called `env-vars` with [configuration settings described here](https://github.com/VeryLittleGravitas/CDTADPQ/wiki/Environment-Configuration).
 
 7.  Run the application unit tests to ensure everything is installed correctly.
     
