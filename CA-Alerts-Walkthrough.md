@@ -1,0 +1,1 @@
+## Receiving an SMS confirmation code
