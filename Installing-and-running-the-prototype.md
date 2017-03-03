@@ -15,25 +15,25 @@ Now follow these steps in your bash terminal:
 
 1.  Git clone `VeryLittleGravitas/CDTADPQ` to a local directory.
     
-        git clone https://github.com/VeryLittleGravitas/CDTADPQ
-        cd CDTADPQ
+        $ git clone https://github.com/VeryLittleGravitas/CDTADPQ
+        $ cd CDTADPQ
 
 2.  Prepare a [Python virtual environment](http://docs.python-guide.org/en/latest/dev/virtualenvs/). 
     
-        virtualenv --python `which python3` venv-CDTADPQ
-        source venv-CDTADPQ/bin/activate
+        $ virtualenv --python `which python3` venv-CDTADPQ
+        $ source venv-CDTADPQ/bin/activate
 
 3.  Python dependencies are listed in [the requirements file](https://pip.readthedocs.io/en/1.1/requirements.html).
     Install them with Pip.
     
-        pip install -r requirements.txt
+        $ pip install -r requirements.txt
 
-4.  Create a new Postgres database. Details for this step will vary depending
-    on your system. With [Postgres.app for Mac OS X](http://postgresapp.com/),
-    the steps below should just work.
+4.  Create a new Postgres database. With [Postgres.app 9.5 for Mac OS X](http://postgresapp.com/),
+    the steps below should work:
     
-        psql -c 'create database test_adpq'
-        DATABASE_URL=postgres://localhost/test_adpq python -m CDTADPQ.data.recreate
+        $ "/Applications/Postgres.app/Contents/Versions/9.5/bin/psql" 
+ -c 'create database test_adpq'
+        $ DATABASE_URL=postgres://localhost/test_adpq python -m CDTADPQ.data.recreate
 
 5.  To send SMS, [create a Twilio account](https://www.twilio.com).
     Set up [a phone number capable of sending text messages](https://www.twilio.com/console/phone-numbers/incoming)
