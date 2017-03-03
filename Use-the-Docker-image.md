@@ -18,8 +18,7 @@ Dependencies:
 
         $ docker images
 
-The command should return a list of images and you should see something like:
-
+The command should return something like this:
 
         REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE  
         ca-alerts           latest              25442027c068        1 minute ago        469 MB
