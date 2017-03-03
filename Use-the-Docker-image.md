@@ -14,4 +14,11 @@ Dependencies:
 
         $ docker build -t ca-alerts .
 
-3. Do something else so that they image can run
+3. Check that the image exists
+
+        $ docker images
+
+The command should return a list of images and you should see something like:
+
+        REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
+ca-alerts           latest              25442027c068        27 minutes ago      469 MB
