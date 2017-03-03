@@ -1,4 +1,9 @@
-## Dependencies
+CA-Alerts has been deployed into a Docker container. Follow these instructions to run the application from the container.
+
+Dependencies:
+
+* A [Github](https://github.com) account
+* [Docker](https://www.docker.com) for your appropriate platform
 
 1.  Git clone `VeryLittleGravitas/CDTADPQ` to a local directory.
     
